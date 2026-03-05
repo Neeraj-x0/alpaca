@@ -1,0 +1,9 @@
+alpaca-trade-api>=3.0.0
+anthropic>=0.39.0
+pandas>=2.0.0
+pandas-ta>=0.3.14b
+newsapi-python>=0.2.7
+sqlalchemy>=2.0.0
+apscheduler>=3.10.0
+streamlit>=1.30.0
+python-dotenv>=1.0.0
